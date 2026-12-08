@@ -1,0 +1,36 @@
+{
+  "name": "instantlocalhost-mcp",
+  "version": "1.1.1",
+  "mcpName": "com.instantlocalhost/instantlocalhost",
+  "description": "MCP server that lets AI tools (Claude, Codex, Cursor…) share localhost apps on public HTTPS URLs through instantlocalhost. Uses your own ssh; no account needed.",
+  "type": "module",
+  "bin": {
+    "instantlocalhost-mcp": "bin/instantlocalhost-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tunnel",
+    "localhost",
+    "ssh",
+    "webhooks",
+    "ngrok-alternative"
+  ],
+  "homepage": "https://instantlocalhost.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wdonayre/instantlocalhost-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wdonayre/instantlocalhost-mcp/issues"
+  },
+  "license": "MIT"
+}
