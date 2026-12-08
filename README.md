@@ -72,4 +72,7 @@ This is the open-source (MIT) MCP helper. The instantlocalhost service it talks 
 - Docs: [instantlocalhost.com/docs/mcp](https://instantlocalhost.com/docs/mcp)
 - npm: [instantlocalhost-mcp](https://www.npmjs.com/package/instantlocalhost-mcp)
 - Official MCP Registry: `com.instantlocalhost/instantlocalhost`
+- Glama: [instantlocalhost-mcp on Glama](https://glama.ai/mcp/servers/wdonayre/instantlocalhost-mcp), where you can browse its tools and quality score
+
+[![wdonayre/instantlocalhost-mcp MCP server](https://glama.ai/mcp/servers/wdonayre/instantlocalhost-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wdonayre/instantlocalhost-mcp)
 - Bugs and ideas: [open an issue](https://github.com/wdonayre/instantlocalhost-mcp/issues)
